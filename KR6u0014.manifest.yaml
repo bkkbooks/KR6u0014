@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0014_000.yaml, hash: 'sha256:c98fbef31673ded34ca2ef0bd3c11592866cfcafbbe96ac60b69734b3902f54f'}
-  - {seq: 1, filename: KR6u0014_001.yaml, hash: 'sha256:b4241f51d562c7b07ddf1db2924d6ecae638fd0fc15a4eb9d9753c6508a27579'}
+  - {seq: 1, filename: KR6u0014_001.yaml, hash: 'sha256:6854a071ff30faa6434e6d96d27efd000030e15376f41d60872324af108f0159'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0014_001.markers.yaml, hash: 'sha256:562c7d40b671ff0e83e3295524bf7c5e49d591a78081dabae302f1b847b3bca9'}
+  - {seq: 0, role: markers, filename: assets/KR6u0014_000.markers.yaml, hash: 'sha256:be989b549f95146616b276be883d5edb1d15be8561110934674a9a6d95f045a7'}
+  - {seq: 1, role: markers, filename: assets/KR6u0014_001.markers.yaml, hash: 'sha256:91612ba62299045151bec36e0ae6d1fb432b04ee906a1b734ccfe1c429ca3c24'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 佛說救疾經一卷
   type: juan
   level: 1
-hash: sha256:9d1ece7df4bea7174da4bc5a7d06042a2e00525d743ddd11266202d1ae51b808
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cec7e45ea3655dabd1bb11a506f88ec3c7fb870b2e43cb94aec6812729104e9d
