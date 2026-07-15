@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6u0014/v1
 canonical_location: https://kanripo.org/bkk/KR6u0014/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 救疾經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0014_000.yaml, hash: 'sha256:c98fbef31673ded34ca2ef0bd3c11592866cfcafbbe96ac60b69734b3902f54f'}
-  - {seq: 1, filename: KR6u0014_001.yaml, hash: 'sha256:6854a071ff30faa6434e6d96d27efd000030e15376f41d60872324af108f0159'}
+  - {seq: 1, filename: KR6u0014_001.yaml, hash: 'sha256:430a25486346c248568d364d1a3fdf08eb9b5f2ceccd48b14b97e64354ea8f4c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6u0014_000.markers.yaml, hash: 'sha256:be989b549f95146616b276be883d5edb1d15be8561110934674a9a6d95f045a7'}
-  - {seq: 1, role: markers, filename: assets/KR6u0014_001.markers.yaml, hash: 'sha256:91612ba62299045151bec36e0ae6d1fb432b04ee906a1b734ccfe1c429ca3c24'}
+  - {seq: 1, role: markers, filename: assets/KR6u0014_001.markers.yaml, hash: 'sha256:9511222665e84f68d449bfb59461493bd4ee9a04c56752f069a7c1d5efe1852a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 佛說救疾經一卷
   type: juan
   level: 1
-hash: sha256:cec7e45ea3655dabd1bb11a506f88ec3c7fb870b2e43cb94aec6812729104e9d
+hash: sha256:a922104e426270a977f9e8baeaa1f9effcc95d78915dfd2097c8e268ac60c1fb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
